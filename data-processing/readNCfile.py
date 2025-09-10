@@ -1,7 +1,7 @@
 import xarray as xr
 import matplotlib.pyplot as plt
 
-path = "CO_DMQCGL01_20240101_PR_PF.nc"  # or .nc
+path = "D:\SIH-2025\data-processing\CO_DMQCGL01_20240101_PR_PF.nc"  # or .nc
 with open(path, "rb") as f:
     sig = f.read(8)
 print(sig)
