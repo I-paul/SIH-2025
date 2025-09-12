@@ -1,89 +1,73 @@
-import { useState ,useEffect} from "react";
+import { useState, useEffect } from 'react'
+import './App.css'
+import Navbar from './sections/navbar'
+import Hero from './sections/hero'
+import Visuals from './sections/visuals'
+import Model from './sections/model'
+
+// Loading Component
+const LoadingScreen = () => (
+  <div className="fixed inset-0 bg-gradient-to-br from-blue-900 via-slate-800 to-teal-900 flex items-center justify-center z-50">
+    <div className="text-center">
+      <div className="relative">
+        <div className="w-24 h-24 border-4 border-blue-300 border-t-white rounded-full animate-spin mx-auto mb-8"></div>
+        <div className="absolute inset-0 w-24 h-24 border-4 border-transparent border-b-teal-400 rounded-full animate-ping mx-auto"></div>
+      </div>
+      <div className="text-white text-2xl font-bold mb-4">BlueMind</div>
+      <div className="text-blue-300 text-lg">Loading Marine Intelligence...</div>
+      <div className="mt-4 flex justify-center space-x-2">
+        <div className="w-2 h-2 bg-blue-400 rounded-full animate-bounce" style={{animationDelay: '0ms'}}></div>
+        <div className="w-2 h-2 bg-teal-400 rounded-full animate-bounce" style={{animationDelay: '150ms'}}></div>
+        <div className="w-2 h-2 bg-blue-400 rounded-full animate-bounce" style={{animationDelay: '300ms'}}></div>
+      </div>
+    </div>
+  </div>
+);
 
 function App() {
-  const [data, setData] = useState(null);
-  const [events, setEvents] = useState(null);
-  const [fishData, setFishData] = useState(null);
-  const [species, setSpecies] = useState("");
-  
-  const API_BASE_URL = "http://localhost:3000";
+  const [loading, setLoading] = useState(true);
+  const [activeSection, setActiveSection] = useState('home');
 
   useEffect(() => {
-    fetch(API_BASE_URL)
-      .then((response) => response.json())
-      .then((data) => setData(data))
-      .catch((error) => console.error("Error fetching data:", error));
+    // Simulate loading time
+    const timer = setTimeout(() => {
+      setLoading(false);
+    }, 2500);
+
+    return () => clearTimeout(timer);
   }, []);
 
-  const fetchEvents = () => {
-    fetch(`${API_BASE_URL}/events`)
-      .then((response) => response.json())
-      .then((data) => setEvents(data))
-      .catch((error) => console.error("Error fetching events:", error));
-  };
-
-  const fetchFishBySpecies = () => {
-    if (!species.trim()) {
-      alert("Please enter a species name");
-      return;
-    }
-    fetch(`${API_BASE_URL}/fish/${encodeURIComponent(species)}`)
-      .then((response) => response.json())
-      .then((data) => setFishData(data))
-      .catch((error) => console.error("Error fetching fish data:", error));
-  };
+  if (loading) {
+    return <LoadingScreen />;
+  }
 
   return (
-    <div className="flex flex-col m-4 bg-blue-700 text-white p-4 ">
-      <h1 className="text-xl font-bold text-amber-50">Marine Data API Response</h1>
-      {data ? (
-        <pre className="m-3 p-3 border-2 border-white ">{JSON.stringify(data, null, 2)}</pre>
-      ) : (
-        <p>Loading...</p>
-      )}
-      
-      <button 
-        onClick={fetchEvents}
-        className="mt-4 bg-blue-500 hover:bg-blue-600 px-4 py-2 rounded"
-      >
-        Fetch Database Events
-      </button>
-      
-      <div className="mt-4">
-        <input
-          type="text"
-          value={species}
-          onChange={(e) => setSpecies(e.target.value)}
-          placeholder="Enter species scientific name (e.g., Thunnus albacares)"
-          className="px-3 py-2 text-black rounded mr-2 w-80"
-        />
-        <button 
-          onClick={fetchFishBySpecies}
-          className="bg-green-500 hover:bg-green-600 px-4 py-2 rounded"
-        >
-          Fetch Fish Data
-        </button>
+    <div className="min-h-screen bg-gradient-to-br from-slate-50 via-blue-50 to-teal-50">
+      {/* Background Pattern */}
+      <div className="fixed inset-0 -z-10 opacity-30">
+        <div className="absolute inset-0 bg-[radial-gradient(circle_at_1px_1px,_rgba(59,130,246,0.15)_1px,_transparent_0)] bg-[size:20px_20px]"></div>
+        <div className="absolute top-1/4 left-1/4 w-72 h-72 bg-blue-200 rounded-full mix-blend-multiply filter blur-xl opacity-30 animate-blob"></div>
+        <div className="absolute top-1/3 right-1/4 w-72 h-72 bg-teal-200 rounded-full mix-blend-multiply filter blur-xl opacity-30 animate-blob animation-delay-2000"></div>
+        <div className="absolute bottom-1/4 left-1/3 w-72 h-72 bg-indigo-200 rounded-full mix-blend-multiply filter blur-xl opacity-30 animate-blob animation-delay-4000"></div>
       </div>
+
+      <Navbar activeSection={activeSection} setActiveSection={setActiveSection} />
       
-      {events && (
-        <div className="mt-4">
-          <h2 className="text-lg font-bold">Database Events:</h2>
-          <pre className="m-3 p-3 border-2 border-white max-h-96 overflow-y-auto">
-            {JSON.stringify(events, null, 2)}
-          </pre>
-        </div>
-      )}
-      
-      {fishData && (
-        <div className="mt-4">
-          <h2 className="text-lg font-bold">Fish Data for "{species}":</h2>
-          <pre className="m-3 p-3 border-2 border-white max-h-96 overflow-y-auto">
-            {JSON.stringify(fishData, null, 2)}
-          </pre>
-        </div>
-      )}
+      <main className="relative z-10">
+        {activeSection === 'home' && <Hero />}
+        {activeSection === 'analytics' && (
+          <div className="container mx-auto px-6 py-12">
+            <Visuals />
+          </div>
+        )}
+        {activeSection === 'models' && (
+          <div className="container mx-auto px-6 py-12">
+            <Model />
+          </div>
+        )}
+      </main>
     </div>
-  );
+  )
 }
 
-export default App;
+export default App

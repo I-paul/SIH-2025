@@ -1,0 +1,260 @@
+timestamp,lat,lon,depth_m,species,abundance,temp_c,salinity_psu,chl_mg_m3,source
+2024-01-01,7.624,79.803,0,Sardinella longiceps,384,28.65,35.46,0.24,eDNA
+2024-01-01,7.575,76.463,0,Epinephelus marginatus,400,28.33,35.29,0.4,eDNA
+2024-01-01,6.923,79.209,0,Porites lutea (coral),23,27.32,35.18,0.1,eDNA
+2024-01-01,7.314,79.315,0,Zooplankton,26361,26.65,34.74,0.59,underwater_camera
+2024-01-01,6.765,76.784,10,Fistularia commersonii,314,27.88,34.91,0.45,eDNA
+2024-01-01,7.055,79.878,0,Thunnus albacares,199,28.22,35.26,0.93,trawl_survey
+2024-01-01,7.276,78.65,5,Epinephelus marginatus,495,28.21,34.41,0.59,eDNA
+2024-01-01,8.946,78.827,50,Epinephelus marginatus,365,28.89,35.23,0.17,trawl_survey
+2024-01-01,8.323,76.682,5,Zooplankton,46463,27.4,34.91,0.72,trawl_survey
+2024-01-01,8.856,76.799,50,Epinephelus marginatus,371,30.56,35.12,0.14,underwater_camera
+2024-01-01,8.336,76.558,5,Porites lutea (coral),43,27.09,34.58,0.51,trawl_survey
+2024-01-01,7.05,77.217,0,Sardinella longiceps,52,25.39,35.29,0.36,satellite
+2024-01-01,6.562,79.88,100,Porites lutea (coral),10,27.53,35.16,0.26,underwater_camera
+2024-01-01,6.968,76.232,5,Epinephelus marginatus,76,28.28,35.3,0.74,trawl_survey
+2024-01-01,7.82,76.488,5,Phytoplankton,54597,27.47,35.0,0.92,eDNA
+2024-01-16,7.186,76.308,20,Coris julis,478,27.19,34.85,0.94,satellite
+2024-01-16,8.026,79.63,50,Epinephelus marginatus,88,27.47,34.55,0.78,underwater_camera
+2024-01-16,6.576,76.432,100,Thunnus albacares,316,28.09,34.91,0.38,satellite
+2024-01-16,8.184,79.084,10,Epinephelus marginatus,348,31.37,34.72,0.48,eDNA
+2024-01-16,6.691,77.244,5,Thunnus albacares,199,29.18,34.73,0.67,eDNA
+2024-01-16,9.162,77.889,20,Fistularia commersonii,88,28.36,34.81,0.78,eDNA
+2024-01-31,8.685,77.471,0,Sardinella longiceps,445,29.41,35.42,0.58,trawl_survey
+2024-01-31,9.192,79.602,0,Coris julis,227,26.56,35.36,0.41,satellite
+2024-01-31,6.913,77.364,50,Sardinella longiceps,353,27.64,35.17,0.69,trawl_survey
+2024-01-31,8.436,76.697,50,Zooplankton,79352,27.08,35.46,0.94,eDNA
+2024-01-31,8.273,78.71,50,Thunnus albacares,202,28.01,34.89,0.3,underwater_camera
+2024-01-31,6.771,79.341,5,Lutjanus campechanus,410,27.01,34.83,0.14,underwater_camera
+2024-01-31,9.457,76.968,10,Epinephelus marginatus,75,29.14,35.23,0.31,underwater_camera
+2024-01-31,8.952,78.221,100,Porites lutea (coral),22,26.39,35.06,0.18,eDNA
+2024-01-31,7.355,76.148,100,Porites lutea (coral),39,28.06,35.74,0.15,eDNA
+2024-01-31,8.609,77.455,5,Coris julis,76,27.98,34.5,0.37,satellite
+2024-01-31,6.86,77.35,5,Zooplankton,61856,27.84,35.12,0.57,underwater_camera
+2024-01-31,7.781,79.272,5,Cymodocea serrulata (seagrass),50,25.34,35.1,0.3,eDNA
+2024-01-31,9.178,78.157,10,Phytoplankton,45093,27.3,34.9,0.31,trawl_survey
+2024-01-31,7.336,79.633,100,Cymodocea serrulata (seagrass),32,27.43,34.87,0.54,underwater_camera
+2024-01-31,8.924,78.534,10,Sardinella longiceps,122,28.26,35.09,0.27,trawl_survey
+2024-02-15,8.588,78.28,50,Epinephelus marginatus,370,28.23,34.76,0.99,eDNA
+2024-02-15,9.053,77.268,50,Cymodocea serrulata (seagrass),32,28.21,34.63,0.94,satellite
+2024-02-15,9.285,77.713,100,Zooplankton,31643,27.55,35.23,0.45,eDNA
+2024-02-15,9.321,79.816,0,Porites lutea (coral),13,27.78,35.21,0.11,satellite
+2024-02-15,8.667,77.123,50,Thunnus albacares,48,28.04,34.96,0.26,underwater_camera
+2024-02-15,8.884,78.011,10,Epinephelus marginatus,34,27.74,35.82,0.28,satellite
+2024-02-15,8.449,79.397,50,Porites lutea (coral),5,28.82,35.57,0.18,eDNA
+2024-02-15,7.173,78.849,5,Fistularia commersonii,395,27.25,34.66,0.77,satellite
+2024-02-15,6.804,78.654,100,Porites lutea (coral),43,29.87,35.14,0.69,satellite
+2024-02-15,6.752,76.647,50,Thunnus albacares,450,28.23,35.25,0.11,eDNA
+2024-02-15,8.678,79.588,0,Coris julis,261,28.25,35.1,0.68,satellite
+2024-02-15,7.603,77.061,20,Sardinella longiceps,62,28.88,34.93,0.67,eDNA
+2024-03-01,7.147,78.492,100,Cymodocea serrulata (seagrass),41,30.39,35.55,0.67,underwater_camera
+2024-03-01,7.312,77.756,0,Thunnus albacares,342,27.23,35.5,0.26,underwater_camera
+2024-03-01,6.969,77.001,10,Phytoplankton,63883,29.77,35.12,0.69,underwater_camera
+2024-03-01,8.678,79.903,5,Zooplankton,63354,25.97,35.06,0.82,satellite
+2024-03-01,8.968,77.441,10,Zooplankton,38080,28.06,34.68,0.79,satellite
+2024-03-01,8.607,77.438,0,Epinephelus marginatus,120,28.91,34.82,0.83,trawl_survey
+2024-03-01,7.627,76.376,100,Sardinella longiceps,122,27.51,35.02,0.52,trawl_survey
+2024-03-01,8.45,78.808,50,Epinephelus marginatus,8,28.23,35.05,0.4,trawl_survey
+2024-03-01,9.101,79.653,10,Sardinella longiceps,306,28.52,36.16,0.82,satellite
+2024-03-01,6.92,78.073,100,Fistularia commersonii,229,28.36,35.17,0.73,underwater_camera
+2024-03-01,8.128,77.146,0,Fistularia commersonii,41,27.59,35.02,0.13,satellite
+2024-03-16,7.34,79.819,100,Thunnus albacares,36,28.38,35.5,0.65,underwater_camera
+2024-03-16,7.759,76.991,100,Fistularia commersonii,414,29.27,34.79,0.11,trawl_survey
+2024-03-16,6.848,76.184,5,Epinephelus marginatus,102,27.76,35.56,0.19,underwater_camera
+2024-03-16,7.975,77.894,5,Phytoplankton,34050,27.75,34.63,0.46,eDNA
+2024-03-16,8.348,78.54,20,Epinephelus marginatus,452,27.87,34.86,0.66,trawl_survey
+2024-03-31,7.738,77.488,50,Porites lutea (coral),8,27.33,35.35,0.94,eDNA
+2024-03-31,8.22,78.527,0,Cymodocea serrulata (seagrass),9,26.21,34.87,0.4,satellite
+2024-03-31,7.668,76.043,50,Thunnus albacares,440,28.32,34.96,0.96,satellite
+2024-03-31,9.208,78.021,50,Porites lutea (coral),15,27.48,35.28,0.91,trawl_survey
+2024-03-31,9.075,77.716,0,Sardinella longiceps,304,28.83,35.24,0.19,underwater_camera
+2024-03-31,7.346,76.71,5,Coris julis,116,28.75,35.18,0.99,trawl_survey
+2024-03-31,8.009,79.426,50,Thunnus albacares,30,27.02,35.14,0.16,trawl_survey
+2024-03-31,9.035,76.093,20,Coris julis,479,27.41,35.25,0.21,underwater_camera
+2024-03-31,7.658,79.845,0,Lutjanus campechanus,199,27.51,35.06,0.39,trawl_survey
+2024-03-31,7.665,78.573,20,Zooplankton,38016,30.13,34.41,0.95,underwater_camera
+2024-03-31,8.427,76.106,0,Epinephelus marginatus,90,28.65,35.04,0.62,underwater_camera
+2024-03-31,8.59,78.516,10,Phytoplankton,73788,28.36,35.17,0.82,satellite
+2024-04-15,6.536,79.88,50,Porites lutea (coral),5,28.22,35.0,0.17,eDNA
+2024-04-15,7.625,77.143,20,Porites lutea (coral),50,27.66,35.14,0.97,eDNA
+2024-04-15,6.853,78.597,5,Fistularia commersonii,150,28.52,35.46,0.97,satellite
+2024-04-15,7.978,76.045,5,Fistularia commersonii,456,27.32,34.99,0.21,trawl_survey
+2024-04-15,9.342,79.944,0,Sardinella longiceps,239,27.34,35.41,0.18,trawl_survey
+2024-04-15,8.831,78.234,0,Porites lutea (coral),18,28.86,34.95,0.2,eDNA
+2024-04-15,6.803,76.336,5,Coris julis,207,27.57,35.06,0.84,satellite
+2024-04-15,7.553,76.468,10,Epinephelus marginatus,347,28.41,34.83,0.66,eDNA
+2024-04-15,7.983,76.23,50,Thunnus albacares,219,25.91,35.53,0.9,eDNA
+2024-04-15,8.518,79.009,0,Cymodocea serrulata (seagrass),20,28.62,35.19,0.18,trawl_survey
+2024-04-15,8.619,76.325,100,Coris julis,239,26.55,34.58,0.83,eDNA
+2024-04-30,9.026,79.353,0,Lutjanus campechanus,284,25.55,34.73,0.35,trawl_survey
+2024-04-30,8.06,79.409,10,Porites lutea (coral),31,30.06,35.53,0.89,satellite
+2024-04-30,7.71,76.536,5,Lutjanus campechanus,414,29.49,35.26,0.29,satellite
+2024-04-30,9.362,78.425,10,Sardinella longiceps,465,28.71,34.66,0.66,eDNA
+2024-04-30,9.334,79.399,20,Lutjanus campechanus,26,27.69,34.52,0.22,eDNA
+2024-04-30,6.669,79.459,10,Cymodocea serrulata (seagrass),40,28.01,35.01,0.79,satellite
+2024-04-30,9.462,76.602,50,Phytoplankton,11267,26.29,35.41,0.97,trawl_survey
+2024-04-30,7.574,76.454,5,Epinephelus marginatus,346,28.24,35.61,0.8,trawl_survey
+2024-04-30,8.554,76.65,10,Sardinella longiceps,6,26.68,35.55,0.94,eDNA
+2024-04-30,6.733,79.898,10,Sardinella longiceps,52,26.09,35.11,0.83,underwater_camera
+2024-04-30,7.332,76.752,5,Coris julis,263,25.88,34.84,0.63,underwater_camera
+2024-04-30,7.343,79.802,10,Cymodocea serrulata (seagrass),18,27.89,35.29,0.66,eDNA
+2024-04-30,7.864,78.51,0,Porites lutea (coral),14,28.87,35.06,0.14,eDNA
+2024-04-30,8.162,79.877,0,Lutjanus campechanus,140,30.28,35.12,0.73,trawl_survey
+2024-04-30,9.098,76.181,5,Coris julis,87,27.93,34.92,0.83,underwater_camera
+2024-05-15,7.054,76.837,0,Thunnus albacares,310,27.72,34.31,0.66,underwater_camera
+2024-05-15,8.01,78.762,100,Porites lutea (coral),26,27.3,35.06,0.89,trawl_survey
+2024-05-15,6.766,76.483,10,Fistularia commersonii,333,26.57,34.94,0.43,underwater_camera
+2024-05-15,7.077,76.163,20,Fistularia commersonii,147,27.47,34.76,0.26,trawl_survey
+2024-05-15,7.537,79.587,5,Sardinella longiceps,342,30.06,34.9,0.26,satellite
+2024-05-15,9.263,76.244,0,Coris julis,96,28.85,34.81,0.77,eDNA
+2024-05-15,9.44,77.97,20,Epinephelus marginatus,107,29.12,34.57,0.32,underwater_camera
+2024-05-15,7.69,78.488,100,Thunnus albacares,200,26.3,34.98,0.51,trawl_survey
+2024-05-15,7.812,79.617,20,Epinephelus marginatus,141,28.2,34.35,0.81,satellite
+2024-05-15,6.909,76.058,0,Lutjanus campechanus,382,29.06,34.47,0.45,eDNA
+2024-05-15,6.728,76.516,10,Coris julis,425,28.37,34.72,0.26,satellite
+2024-05-30,6.836,77.591,50,Cymodocea serrulata (seagrass),24,27.42,35.23,0.25,underwater_camera
+2024-05-30,7.355,76.693,5,Phytoplankton,59695,25.5,35.21,0.98,satellite
+2024-05-30,6.805,76.611,100,Coris julis,288,27.35,34.85,0.27,satellite
+2024-05-30,8.212,77.424,100,Phytoplankton,52753,28.03,35.04,0.31,underwater_camera
+2024-05-30,7.795,76.51,100,Coris julis,264,27.12,34.59,0.68,eDNA
+2024-05-30,7.134,77.31,10,Phytoplankton,19171,29.69,35.26,0.81,eDNA
+2024-05-30,7.227,77.077,0,Phytoplankton,10221,27.81,34.99,0.39,satellite
+2024-05-30,8.035,78.128,20,Cymodocea serrulata (seagrass),17,27.87,34.71,0.58,eDNA
+2024-05-30,7.607,77.85,100,Fistularia commersonii,228,28.85,34.7,0.91,trawl_survey
+2024-05-30,7.995,76.348,50,Fistularia commersonii,344,30.37,35.3,0.77,trawl_survey
+2024-06-14,8.886,76.807,20,Phytoplankton,35485,27.68,34.9,0.83,underwater_camera
+2024-06-14,8.131,79.626,0,Porites lutea (coral),20,27.12,35.09,0.95,trawl_survey
+2024-06-14,8.743,78.011,20,Epinephelus marginatus,95,28.33,34.93,0.45,underwater_camera
+2024-06-14,8.95,77.757,100,Sardinella longiceps,462,27.32,34.33,0.37,trawl_survey
+2024-06-14,8.496,78.092,20,Phytoplankton,41979,28.87,34.9,0.45,satellite
+2024-06-14,6.699,78.964,0,Epinephelus marginatus,248,29.17,35.08,0.23,trawl_survey
+2024-06-14,9.289,79.322,5,Epinephelus marginatus,80,28.17,35.03,0.26,trawl_survey
+2024-06-14,8.781,78.383,0,Epinephelus marginatus,349,25.53,34.76,0.41,eDNA
+2024-06-14,6.903,76.253,10,Porites lutea (coral),47,27.4,35.23,0.71,eDNA
+2024-06-14,6.963,77.925,50,Zooplankton,32241,27.35,35.01,0.4,trawl_survey
+2024-06-14,7.227,76.459,20,Zooplankton,67954,26.48,35.24,0.62,satellite
+2024-06-14,8.808,76.748,20,Cymodocea serrulata (seagrass),43,27.24,34.46,0.56,eDNA
+2024-06-14,8.506,79.718,0,Coris julis,151,30.04,35.49,0.35,satellite
+2024-06-29,9.017,76.499,50,Zooplankton,64496,30.54,35.16,0.46,trawl_survey
+2024-06-29,9.303,79.702,0,Phytoplankton,63424,27.01,34.96,0.99,eDNA
+2024-06-29,6.958,78.305,100,Lutjanus campechanus,366,26.66,35.57,0.76,satellite
+2024-06-29,9.296,78.261,5,Lutjanus campechanus,123,28.48,35.07,0.74,underwater_camera
+2024-06-29,8.25,77.603,0,Coris julis,125,28.65,34.98,0.24,eDNA
+2024-06-29,8.259,78.024,10,Fistularia commersonii,462,27.8,35.01,0.88,trawl_survey
+2024-06-29,7.188,78.889,100,Coris julis,397,28.87,35.41,0.72,underwater_camera
+2024-06-29,9.13,77.368,20,Coris julis,389,29.29,34.87,0.23,satellite
+2024-06-29,7.245,78.976,50,Zooplankton,30861,28.07,34.86,0.79,underwater_camera
+2024-06-29,8.1,79.576,20,Cymodocea serrulata (seagrass),37,27.51,35.12,0.38,underwater_camera
+2024-06-29,8.383,77.34,5,Zooplankton,79616,28.34,34.88,0.66,eDNA
+2024-06-29,8.128,77.007,100,Epinephelus marginatus,145,26.94,34.85,0.92,underwater_camera
+2024-07-14,6.664,77.341,20,Phytoplankton,12560,26.99,34.5,0.58,underwater_camera
+2024-07-14,9.26,77.385,20,Sardinella longiceps,487,29.27,34.75,0.51,eDNA
+2024-07-14,7.174,77.81,10,Phytoplankton,64921,27.75,34.92,0.55,satellite
+2024-07-14,7.757,79.659,20,Epinephelus marginatus,144,29.08,34.45,0.67,underwater_camera
+2024-07-14,6.539,78.654,20,Sardinella longiceps,204,27.73,34.67,0.18,eDNA
+2024-07-14,9.491,78.009,100,Phytoplankton,31632,27.32,35.04,0.77,underwater_camera
+2024-07-14,7.13,79.592,5,Cymodocea serrulata (seagrass),39,27.43,34.84,0.13,trawl_survey
+2024-07-14,7.916,78.259,20,Cymodocea serrulata (seagrass),41,29.39,34.2,0.5,trawl_survey
+2024-07-29,9.067,79.321,100,Porites lutea (coral),8,29.65,34.7,0.28,eDNA
+2024-07-29,7.166,76.924,10,Phytoplankton,46471,28.1,34.96,0.26,underwater_camera
+2024-07-29,8.458,76.953,10,Thunnus albacares,245,27.76,34.89,0.75,trawl_survey
+2024-07-29,9.338,77.493,5,Sardinella longiceps,138,28.83,34.6,0.47,underwater_camera
+2024-07-29,7.702,78.239,100,Phytoplankton,27786,27.66,34.89,0.88,underwater_camera
+2024-07-29,6.576,76.625,10,Epinephelus marginatus,237,28.94,35.38,0.12,eDNA
+2024-08-13,7.379,79.585,100,Thunnus albacares,404,28.33,34.62,0.48,trawl_survey
+2024-08-13,9.178,79.27,0,Epinephelus marginatus,107,26.76,34.76,0.44,trawl_survey
+2024-08-13,8.271,77.072,50,Lutjanus campechanus,127,26.72,35.53,0.6,satellite
+2024-08-13,7.808,77.178,20,Thunnus albacares,293,28.97,34.99,0.82,satellite
+2024-08-13,7.776,76.09,20,Coris julis,397,28.31,34.49,0.67,eDNA
+2024-08-13,7.274,76.557,5,Cymodocea serrulata (seagrass),43,26.71,35.03,0.35,trawl_survey
+2024-08-13,6.555,79.657,5,Coris julis,60,28.2,34.71,0.35,trawl_survey
+2024-08-13,8.163,78.606,10,Cymodocea serrulata (seagrass),48,27.53,35.16,0.11,underwater_camera
+2024-08-28,9.119,78.929,5,Thunnus albacares,147,28.56,35.32,0.72,underwater_camera
+2024-08-28,8.271,77.444,20,Cymodocea serrulata (seagrass),22,26.68,34.93,0.59,eDNA
+2024-08-28,7.239,79.276,50,Porites lutea (coral),35,28.63,35.29,0.34,underwater_camera
+2024-08-28,6.725,78.913,100,Porites lutea (coral),46,29.98,34.99,0.49,eDNA
+2024-08-28,7.989,78.387,100,Lutjanus campechanus,227,29.15,34.79,0.2,satellite
+2024-08-28,8.657,77.188,0,Phytoplankton,74251,27.05,35.79,0.7,trawl_survey
+2024-08-28,8.309,76.981,100,Fistularia commersonii,40,26.48,34.76,0.42,eDNA
+2024-08-28,8.057,76.188,50,Sardinella longiceps,182,28.52,34.78,0.17,underwater_camera
+2024-08-28,8.495,76.701,0,Coris julis,440,27.84,35.24,0.44,trawl_survey
+2024-08-28,6.911,79.6,100,Epinephelus marginatus,43,28.26,35.29,0.64,satellite
+2024-08-28,9.31,78.93,20,Fistularia commersonii,330,28.61,34.54,0.15,underwater_camera
+2024-09-12,9.048,76.999,20,Cymodocea serrulata (seagrass),44,26.47,34.98,0.99,underwater_camera
+2024-09-12,9.332,76.158,10,Sardinella longiceps,258,28.43,35.06,0.26,eDNA
+2024-09-12,8.204,79.662,5,Zooplankton,37802,28.45,34.94,0.97,eDNA
+2024-09-12,9.333,77.897,10,Fistularia commersonii,148,28.03,35.01,0.39,eDNA
+2024-09-12,8.987,76.148,50,Sardinella longiceps,269,26.59,35.15,0.21,satellite
+2024-09-12,6.731,78.785,0,Epinephelus marginatus,373,29.26,34.73,0.16,underwater_camera
+2024-09-12,7.446,78.158,20,Porites lutea (coral),20,27.35,35.31,0.66,underwater_camera
+2024-09-12,9.158,78.463,100,Zooplankton,68743,28.08,35.32,0.95,trawl_survey
+2024-09-27,8.539,76.873,100,Zooplankton,45509,27.83,34.75,0.89,eDNA
+2024-09-27,7.389,76.934,100,Porites lutea (coral),26,27.97,35.07,0.45,eDNA
+2024-09-27,9.334,77.87,10,Epinephelus marginatus,66,26.88,35.11,0.99,satellite
+2024-09-27,7.94,78.51,10,Cymodocea serrulata (seagrass),28,27.55,35.44,0.48,underwater_camera
+2024-09-27,8.713,76.955,50,Porites lutea (coral),27,27.7,34.76,0.36,underwater_camera
+2024-09-27,8.896,79.992,10,Epinephelus marginatus,212,29.22,34.79,0.46,satellite
+2024-10-12,7.195,79.771,0,Porites lutea (coral),49,29.17,35.49,0.56,satellite
+2024-10-12,7.192,76.706,5,Epinephelus marginatus,383,27.38,34.83,0.8,underwater_camera
+2024-10-12,7.55,76.231,10,Cymodocea serrulata (seagrass),38,27.63,34.65,0.78,eDNA
+2024-10-12,8.588,76.616,0,Epinephelus marginatus,156,27.45,35.19,0.3,satellite
+2024-10-12,8.111,78.372,10,Lutjanus campechanus,159,27.16,35.05,0.89,trawl_survey
+2024-10-12,7.297,76.518,100,Porites lutea (coral),13,28.29,35.1,0.69,eDNA
+2024-10-12,8.153,76.348,0,Sardinella longiceps,288,26.25,34.62,0.33,eDNA
+2024-10-12,8.67,77.984,100,Lutjanus campechanus,331,27.48,35.07,0.87,underwater_camera
+2024-10-12,7.985,77.922,0,Sardinella longiceps,298,29.21,35.1,0.41,eDNA
+2024-10-12,8.534,78.263,20,Zooplankton,67733,28.58,34.89,0.82,eDNA
+2024-10-27,7.361,78.468,0,Epinephelus marginatus,65,28.02,35.03,0.33,underwater_camera
+2024-10-27,8.124,79.852,50,Phytoplankton,69049,29.21,34.57,0.94,underwater_camera
+2024-10-27,8.402,78.16,50,Cymodocea serrulata (seagrass),44,27.69,35.07,0.78,satellite
+2024-10-27,6.982,79.272,5,Lutjanus campechanus,420,28.03,35.38,0.11,eDNA
+2024-10-27,9.143,79.487,0,Cymodocea serrulata (seagrass),45,27.63,34.75,0.77,trawl_survey
+2024-10-27,8.592,78.721,0,Thunnus albacares,210,29.38,35.19,0.24,underwater_camera
+2024-10-27,8.475,79.402,0,Coris julis,486,28.41,35.21,0.85,underwater_camera
+2024-11-11,7.139,76.125,10,Cymodocea serrulata (seagrass),47,26.75,35.43,0.88,satellite
+2024-11-11,8.416,77.59,100,Zooplankton,19329,28.9,34.94,0.31,satellite
+2024-11-11,9.353,76.604,0,Epinephelus marginatus,152,28.65,34.97,0.48,eDNA
+2024-11-11,8.55,77.784,5,Sardinella longiceps,214,26.55,34.34,0.25,underwater_camera
+2024-11-11,8.884,78.775,100,Cymodocea serrulata (seagrass),35,29.12,35.39,0.35,eDNA
+2024-11-11,6.637,79.486,100,Epinephelus marginatus,140,27.44,35.11,0.78,trawl_survey
+2024-11-11,8.625,76.269,50,Thunnus albacares,490,26.19,35.29,0.66,satellite
+2024-11-11,6.808,79.749,50,Phytoplankton,50026,27.55,35.06,0.37,trawl_survey
+2024-11-11,6.574,76.088,5,Epinephelus marginatus,93,27.87,34.39,0.79,trawl_survey
+2024-11-26,7.375,78.78,20,Fistularia commersonii,314,28.37,35.14,0.14,eDNA
+2024-11-26,6.6,76.314,5,Zooplankton,78021,27.0,34.92,0.61,underwater_camera
+2024-11-26,8.607,78.239,100,Coris julis,300,27.12,35.01,0.42,trawl_survey
+2024-11-26,7.942,76.42,0,Thunnus albacares,122,28.0,34.65,0.66,trawl_survey
+2024-11-26,8.568,79.202,10,Lutjanus campechanus,304,27.51,34.87,0.19,underwater_camera
+2024-11-26,7.975,76.257,100,Phytoplankton,45683,26.41,35.17,0.82,underwater_camera
+2024-11-26,6.852,76.501,20,Thunnus albacares,244,27.32,35.54,0.28,eDNA
+2024-11-26,6.598,79.683,5,Coris julis,309,29.25,35.15,0.53,eDNA
+2024-11-26,8.813,79.379,10,Lutjanus campechanus,41,28.64,35.4,0.22,trawl_survey
+2024-11-26,7.92,79.873,0,Porites lutea (coral),19,28.27,34.93,0.8,satellite
+2024-11-26,7.431,77.821,20,Thunnus albacares,311,27.55,34.27,0.64,trawl_survey
+2024-12-11,7.242,79.483,20,Thunnus albacares,336,28.77,34.15,0.42,satellite
+2024-12-11,7.213,79.886,0,Epinephelus marginatus,435,28.32,34.91,0.54,trawl_survey
+2024-12-11,8.699,76.526,10,Porites lutea (coral),5,28.49,35.08,0.26,underwater_camera
+2024-12-11,8.277,79.649,0,Cymodocea serrulata (seagrass),20,28.53,34.62,0.67,satellite
+2024-12-11,6.62,79.468,5,Coris julis,286,26.44,35.6,0.75,satellite
+2024-12-11,8.728,77.702,50,Zooplankton,67939,26.77,34.56,0.99,trawl_survey
+2024-12-11,8.541,76.289,0,Epinephelus marginatus,270,29.09,34.97,0.75,eDNA
+2024-12-11,7.96,79.494,10,Zooplankton,73532,27.83,35.27,0.35,trawl_survey
+2024-12-11,7.511,76.728,0,Phytoplankton,77449,28.62,35.34,0.55,trawl_survey
+2024-12-11,7.241,76.638,0,Fistularia commersonii,134,27.68,35.13,0.98,eDNA
+2024-12-11,8.431,78.106,10,Phytoplankton,14809,27.63,35.06,0.15,underwater_camera
+2024-12-11,6.74,79.579,5,Fistularia commersonii,215,29.32,35.06,0.51,underwater_camera
+2024-12-11,9.113,78.856,20,Fistularia commersonii,169,27.42,35.33,0.83,trawl_survey
+2024-12-11,8.409,78.826,20,Thunnus albacares,245,28.06,34.81,0.74,eDNA
+2024-12-11,8.166,78.877,100,Porites lutea (coral),34,28.04,35.04,0.28,underwater_camera
+2024-12-26,7.864,78.062,20,Fistularia commersonii,450,30.09,34.96,0.23,satellite
+2024-12-26,8.022,76.166,10,Porites lutea (coral),39,28.14,35.14,0.88,underwater_camera
+2024-12-26,6.618,76.488,5,Zooplankton,73483,28.73,34.98,0.38,eDNA
+2024-12-26,6.836,77.079,10,Coris julis,433,28.05,34.79,0.94,underwater_camera
+2024-12-26,9.033,79.223,10,Porites lutea (coral),22,29.03,35.07,0.29,trawl_survey
+2024-12-26,7.861,76.944,20,Porites lutea (coral),14,25.9,35.08,0.85,underwater_camera
+2024-12-26,7.793,76.995,5,Cymodocea serrulata (seagrass),37,29.5,35.26,0.25,satellite
+2024-12-26,8.47,77.301,20,Zooplankton,71894,27.53,35.1,0.97,satellite
+2024-12-26,8.279,76.654,100,Coris julis,265,28.37,34.97,0.33,eDNA
+2024-12-26,6.59,77.232,100,Epinephelus marginatus,297,27.06,35.19,0.71,underwater_camera
+2024-12-26,7.003,76.147,0,Coris julis,400,28.85,35.37,0.53,underwater_camera
+2024-12-26,9.41,76.376,5,Phytoplankton,15720,27.38,35.57,0.88,eDNA

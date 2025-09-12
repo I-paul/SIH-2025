@@ -14,7 +14,9 @@ CREATE TABLE ocean.SamplingEvent (
     EventID SERIAL PRIMARY KEY,
     EventDate DATE NOT NULL,
     Country VARCHAR(50),
-    Depth FLOAT,
+    DepthRaw VARCHAR(20),
+    DepthMin FLOAT,
+    DepthMax FLOAT,
     Latitude DOUBLE PRECISION NOT NULL,
     Longitude DOUBLE PRECISION NOT NULL,
     geom GEOMETRY(Point, 4326) -- PostGIS geometry for spatial queries
